@@ -8,44 +8,25 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <header class="navbar">
-        <div class="logo">Mind<span>Labz.</span></div>
-
+        <a class="logo" href="#" onclick="backToHome(); return false;">Mind<span>Labz.</span></a>
         <nav>
-            <a href="#home">Home</a>
-            <a href="#games">Games</a>
-            <a href="#about">About</a>
+            <a href="#" onclick="backToHome(); return false;">Home</a>
+            <a href="#" onclick="showGames(); return false;">Games</a>
+            <a href="#" onclick="showTeacherGuide(); return false;">Teacher Guide</a>
         </nav>
-
-        <button class="nav-button" onclick="startGame()">Let's Play</button>
+        <button class="nav-button" onclick="showGames()">Let's Play</button>
     </header>
 
-    <main id="home" class="hero">
+    <main id="home" class="hero page">
         <div class="hero-content">
             <div class="tagline">✦ YOUR LEARNING PLAYGROUND</div>
-
-            <h1>
-                Learn.<br>
-                Play.<br>
-                <span>Level Up!</span>
-            </h1>
-
-            <p>
-                Learning English doesn't have to be boring.
-                Challenge yourself, play fun mini-games,
-                and level up your English skills!
-            </p>
-
-            <button class="start-button" onclick="startGame()">
-                Get Started <span>→</span>
-            </button>
-
-            <div class="hero-note">
-                ✦ Play. Learn. Repeat.
-            </div>
+            <h1>Learn.<br>Play.<br><span>Level Up!</span></h1>
+            <p>Learning English doesn't have to be boring. Challenge yourself, play fun mini-games, and level up your English skills!</p>
+            <button class="start-button" onclick="showGames()">Get Started <span>→</span></button>
+            <button class="secondary-button" onclick="showTeacherGuide()">How to Use MindLabz</button>
+            <div class="hero-note">✦ Play. Learn. Repeat.</div>
         </div>
-
         <div class="hero-art">
             <div class="game-card">
                 <div class="card-icon">🎮</div>
@@ -53,96 +34,203 @@
                 <p>Your next challenge awaits!</p>
                 <div class="stars">✦ ✦ ✦</div>
             </div>
-
             <div class="floating-star star-one">✦</div>
             <div class="floating-star star-two">✧</div>
             <div class="floating-star star-three">✦</div>
         </div>
     </main>
-<section id="games" class="games-section">
-    <div class="section-heading">
-        <p class="tagline">✦ CHOOSE YOUR CHALLENGE</p>
-        <h2>Pick Your <span>Game!</span></h2>
-        <p>Choose a mini-game and test your English skills.</p>
-    </div>
 
-    <div class="game-list">
-        <div class="game-option">
-            <div class="game-icon">⏳</div>
-            <h3>Past Tense Challenge</h3>
-            <p>Test your knowledge of simple past tense!</p>
-            <button onclick="playPastTense()">Play Now →</button>
+    <section id="games" class="games-section page">
+        <div class="section-heading">
+            <p class="tagline">✦ CHOOSE YOUR CHALLENGE</p>
+            <h2>Pick Your <span>Game!</span></h2>
+            <p>Choose a mini-game based on the English lesson.</p>
         </div>
 
-        <div class="game-option">
-            <div class="game-icon">🕵️</div>
-            <h3>Time-Order Detective</h3>
-            <p>Arrange events in the correct order!</p>
-            <button onclick="playTimeOrder()">Play Now →</button>
-        </div>
-    </div>
-</section>
-   <section id="past-game" class="play-section">
-    <div class="play-container">
+        <div class="game-list">
+            <article class="game-option">
+                <div class="game-icon">⏳</div>
+                <h3>Past Tense Challenge</h3>
+                <p>Test your knowledge of simple past tense through five short questions.</p>
+                <button onclick="playPastTense()">Play Now →</button>
+            </article>
 
-        <p class="tagline">✦ MINDLABZ CHALLENGE</p>
-
-        <h2>Past Tense <span>Challenge</span></h2>
-
-        <div class="question-info">
-            <span>Question 1 of 5</span>
-            <span>⭐ 0 XP</span>
+            <article class="game-option">
+                <div class="game-icon">🕵️</div>
+                <h3>Time-Order Detective</h3>
+                <p>Arrange events and write a short recount paragraph.</p>
+                <button onclick="playTimeOrder()">Play Now →</button>
+            </article>
         </div>
 
-        <div class="question-card">
-            <h3>Choose the correct answer!</h3>
+        <div class="center-actions">
+            <button class="page-navigation-button" onclick="showTeacherGuide()">How to Use MindLabz</button>
+            <button class="plain-navigation-button" onclick="backToHome()">← Back to Home</button>
+        </div>
+    </section>
 
-            <p class="question">
-                Yesterday, I ____ to the beach with my family.
-            </p>
+    <section id="teacher-guide" class="guide-section page">
+        <div class="guide-container">
+            <p class="tagline">✦ QUICK TEACHER GUIDE</p>
+            <h2>How to Use <span>MindLabz</span></h2>
+            <p class="guide-intro">MindLabz is a supplementary activity for the beginning of an English lesson. It is designed to take around 5–10 minutes and does not replace the teacher's lesson plan.</p>
 
-            <div class="answer-options">
-                <button>A. go</button>
-                <button>B. went</button>
-                <button>C. going</button>
+            <div class="guide-steps">
+                <article class="guide-step">
+                    <span>01</span>
+                    <div>
+                        <h3>Open the Website</h3>
+                        <p>Open MindLabz using a browser on a laptop or computer.</p>
+                    </div>
+                </article>
+
+                <article class="guide-step">
+                    <span>02</span>
+                    <div>
+                        <h3>Choose a Game</h3>
+                        <p>Click “Get Started” and select a game that matches the lesson material.</p>
+                    </div>
+                </article>
+
+                <article class="guide-step">
+                    <span>03</span>
+                    <div>
+                        <h3>Explain the Activity</h3>
+                        <p>Briefly explain the instructions and how students should answer.</p>
+                    </div>
+                </article>
+
+                <article class="guide-step">
+                    <span>04</span>
+                    <div>
+                        <h3>Start the Game</h3>
+                        <p>Click “Play Now”, then click “Start Game” when the class is ready.</p>
+                    </div>
+                </article>
+
+                <article class="guide-step">
+                    <span>05</span>
+                    <div>
+                        <h3>Guide Students</h3>
+                        <p>Students can answer using available devices. If devices or internet are limited, the teacher can display the activity and invite students to answer orally or work together.</p>
+                    </div>
+                </article>
+
+                <article class="guide-step">
+                    <span>06</span>
+                    <div>
+                        <h3>Review Together</h3>
+                        <p>Discuss the answers and give brief feedback before continuing the regular lesson.</p>
+                    </div>
+                </article>
             </div>
 
-            <p class="feedback">Select your answer!</p>
-        </div>
-
-    </div>
-</section>
-
-<section id="leaderboard" class="leaderboard-section">
-    <div class="leaderboard-container">
-        <p class="tagline">✦ MINDLABZ RANKING</p>
-        <h2>LEADER<span>BOARD</span></h2>
-        <p class="leaderboard-description">
-            See who leads the challenge!
-        </p>
-
-        <div class="leaderboard-card">
-            <div class="leaderboard-header">
-                <span>RANK</span>
-                <span>PLAYER</span>
-                <span>TOTAL XP</span>
+            <div class="guide-note">
+                <strong>Teacher's note:</strong> Time-Order Detective includes a short writing task. The teacher reviews the paragraph using event order, past tense, and sequence words.
             </div>
 
-            <div id="leaderboard-list">
-                <p class="empty-leaderboard">
-                    No players yet. Be the first to play!
-                </p>
+            <button class="page-navigation-button" onclick="showGames()">← Back to Games</button>
+        </div>
+    </section>
+
+    <section id="past-game" class="play-section page">
+        <div class="play-container">
+            <button class="plain-navigation-button back-games" onclick="showGames()">← Back to Games</button>
+            <p class="tagline">✦ MINDLABZ CHALLENGE</p>
+            <h2 id="game-title">Past Tense <span>Challenge</span></h2>
+
+            <div id="question-info" class="question-info">
+                <span id="question-count">Question 1 of 5</span>
+                <span id="score-display">⭐ 0 XP</span>
+            </div>
+
+            <div id="question-card" class="question-card">
+                <div id="start-screen" class="start-screen">
+                    <div class="start-icon">🚀</div>
+                    <p class="start-tagline">MINDLABZ CHALLENGE</p>
+                    <h2 id="start-title" class="start-title">Are You Ready?</h2>
+                    <p id="start-description" class="start-description">Get ready to test your English skills!</p>
+
+                    <div id="start-details" class="start-details">
+                        <div>⏱ 30 seconds per question</div>
+                        <div>⭐ 10 XP per correct answer</div>
+                        <div>📝 5 questions</div>
+                    </div>
+
+                    <button id="start-game-button" class="start-game-button">START GAME →</button>
+                </div>
+
+                <div id="past-play-area" class="hidden">
+                    <div id="game-status" class="game-status">
+                        <div class="timer-display">⏱ <span id="timer">00:30</span></div>
+                        <div class="progress-container">
+                            <div class="progress-label">
+                                <span>GAME PROGRESS</span>
+                                <span id="progress-text">0%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div id="progress-bar"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3>Choose the correct answer!</h3>
+                    <p id="question-text" class="question"></p>
+
+                    <div id="answer-options" class="answer-options">
+                        <button type="button"></button>
+                        <button type="button"></button>
+                        <button type="button"></button>
+                    </div>
+
+                    <p id="feedback" class="feedback">Select your answer!</p>
+                    <button id="next-button" class="next-button hidden">Next Question →</button>
+                </div>
+
+                <div id="time-order-area" class="hidden">
+                    <p class="activity-intro">Read the events from “A Day at the Beach”. Choose the correct chronological order, then write a short recount paragraph.</p>
+
+                    <h3>Part 1 — Arrange the Events</h3>
+                    <p class="instruction">Choose the events in the order they happened, from first to last.</p>
+
+                    <div id="event-order-fields" class="event-order-fields"></div>
+
+                    <h3 class="writing-heading">Part 2 — Write a Short Recount</h3>
+                    <p class="instruction">Write a short recount paragraph using the events above. Use past tense and sequence words such as <em>first</em>, <em>then</em>, <em>after that</em>, and <em>finally</em>.</p>
+
+                    <textarea id="recount-answer" rows="5" placeholder="Last Sunday, my family and I went to the beach. First, ..."></textarea>
+
+                    <button id="submit-time-order" class="start-game-button">SUBMIT ANSWER</button>
+                    <div id="time-order-feedback" class="time-order-feedback hidden"></div>
+                </div>
+
+                <div id="result-screen" class="result-screen hidden"></div>
             </div>
         </div>
+    </section>
 
-        <button class="page-navigation-button"
-            onclick="startGame()">
-            ← Back to Games
-        </button>
-    </div>
-</section>
+    <section id="leaderboard" class="leaderboard-section page">
+        <div class="leaderboard-container">
+            <p class="tagline">✦ MINDLABZ RANKING</p>
+            <h2>LEADER<span>BOARD</span></h2>
+            <p class="leaderboard-description">See who leads the challenge!</p>
 
-<footer id="about">
+            <div class="leaderboard-card">
+                <div class="leaderboard-header">
+                    <span>RANK</span>
+                    <span>PLAYER</span>
+                    <span>TOTAL XP</span>
+                </div>
+                <div id="leaderboard-list">
+                    <p class="empty-leaderboard">No players yet. Be the first to play!</p>
+                </div>
+            </div>
+
+            <button class="page-navigation-button" onclick="showGames()">← Back to Games</button>
+        </div>
+    </section>
+
+    <footer id="about">
         <p>© 2026 MindLabz. Learn something new every day.</p>
     </footer>
 
